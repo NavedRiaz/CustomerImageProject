@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\CustomerImageApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8831D6-EEBC-45F9-ACF5-B966C060B5E5}|CustomerImageApi\\CustomerImageApi.csproj|c:\\users\\user\\source\\repos\\customerimageapi\\customerimageapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E8831D6-EEBC-45F9-ACF5-B966C060B5E5}|CustomerImageApi\\CustomerImageApi.csproj|solutionrelative:customerimageapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8831D6-EEBC-45F9-ACF5-B966C060B5E5}|CustomerImageApi\\CustomerImageApi.csproj|c:\\users\\user\\source\\repos\\customerimageapi\\customerimageapi\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E8831D6-EEBC-45F9-ACF5-B966C060B5E5}|CustomerImageApi\\CustomerImageApi.csproj|solutionrelative:customerimageapi\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8831D6-EEBC-45F9-ACF5-B966C060B5E5}|CustomerImageApi\\CustomerImageApi.csproj|c:\\users\\user\\source\\repos\\customerimageapi\\customerimageapi\\models\\imageuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E8831D6-EEBC-45F9-ACF5-B966C060B5E5}|CustomerImageApi\\CustomerImageApi.csproj|solutionrelative:customerimageapi\\models\\imageuploaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8831D6-EEBC-45F9-ACF5-B966C060B5E5}|CustomerImageApi\\CustomerImageApi.csproj|c:\\users\\user\\source\\repos\\customerimageapi\\customerimageapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E8831D6-EEBC-45F9-ACF5-B966C060B5E5}|CustomerImageApi\\CustomerImageApi.csproj|solutionrelative:customerimageapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8831D6-EEBC-45F9-ACF5-B966C060B5E5}|CustomerImageApi\\CustomerImageApi.csproj|c:\\users\\user\\source\\repos\\customerimageapi\\customerimageapi\\models\\customerimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E8831D6-EEBC-45F9-ACF5-B966C060B5E5}|CustomerImageApi\\CustomerImageApi.csproj|solutionrelative:customerimageapi\\models\\customerimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8831D6-EEBC-45F9-ACF5-B966C060B5E5}|CustomerImageApi\\CustomerImageApi.csproj|c:\\users\\user\\source\\repos\\customerimageapi\\customerimageapi\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E8831D6-EEBC-45F9-ACF5-B966C060B5E5}|CustomerImageApi\\CustomerImageApi.csproj|solutionrelative:customerimageapi\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E8831D6-EEBC-45F9-ACF5-B966C060B5E5}|CustomerImageApi\\CustomerImageApi.csproj|c:\\users\\user\\source\\repos\\customerimageapi\\customerimageapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3E8831D6-EEBC-45F9-ACF5-B966C060B5E5}|CustomerImageApi\\CustomerImageApi.csproj|solutionrelative:customerimageapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CustomerImageApi\\CustomerImageApi\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "CustomerImageApi\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CustomerImageApi\\CustomerImageApi\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "CustomerImageApi\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAA0wFIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T20:44:55.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CustomerImageApi\\CustomerImageApi\\Program.cs",
+              "RelativeDocumentMoniker": "CustomerImageApi\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CustomerImageApi\\CustomerImageApi\\Program.cs",
+              "RelativeToolTip": "CustomerImageApi\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T20:43:51.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CustomerImageApi\\CustomerImageApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CustomerImageApi\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CustomerImageApi\\CustomerImageApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CustomerImageApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T20:43:15.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ImageUploadDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CustomerImageApi\\CustomerImageApi\\Models\\ImageUploadDto.cs",
+              "RelativeDocumentMoniker": "CustomerImageApi\\Models\\ImageUploadDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CustomerImageApi\\CustomerImageApi\\Models\\ImageUploadDto.cs",
+              "RelativeToolTip": "CustomerImageApi\\Models\\ImageUploadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T20:42:41.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomerImage.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CustomerImageApi\\CustomerImageApi\\Models\\CustomerImage.cs",
+              "RelativeDocumentMoniker": "CustomerImageApi\\Models\\CustomerImage.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CustomerImageApi\\CustomerImageApi\\Models\\CustomerImage.cs",
+              "RelativeToolTip": "CustomerImageApi\\Models\\CustomerImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T20:42:12.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CustomerImageApi\\CustomerImageApi\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "CustomerImageApi\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CustomerImageApi\\CustomerImageApi\\Models\\Customer.cs",
+              "RelativeToolTip": "CustomerImageApi\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T20:41:50.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\CustomerImageApi\\CustomerImageApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CustomerImageApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\CustomerImageApi\\CustomerImageApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CustomerImageApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-15T20:50:40.921Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

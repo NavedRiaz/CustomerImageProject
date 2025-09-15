@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "0rKGol5e7zBNL46fabDMncHS0Jvj6Xc+LjAgDTtLZGA=",
+  "Source": "CustomerImageApi",
+  "BasePath": "_content/CustomerImageApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
